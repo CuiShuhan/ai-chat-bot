@@ -1,0 +1,24 @@
+# Transcript: call_03
+
+[0:10] [Patient] My shoulder hurt when I lift arm, three week already. Need appointment?
+
+[0:14] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] [Patient] Hello, I have shoulder pain when I lift arm. Three weeks now. Can I get help?
+[0:41] [Agent] Yes, we can help with shoulder pain. We have orthopedic specialists who treat joint and muscle issues like yours. Would you like to schedule an appointment to have your shoulder evaluated?
+[0:42] [Patient] Yes, please. I want to see doctor for my shoulder. When is good time?
+[0:55] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:55] [Patient] Yes, I am Julie. Can I make appointment for my shoulder?
+[1:06] [Agent] please provide your date of birth.
+[1:08] [Patient] I was born on April 5, 1985.
+[1:16] [Agent] I need your date of birth to look up your chart. Could you please tell me your date of birth?
+[1:17] [Patient] Oh, sorry! My birthday is April 5, 1985.
+[1:27] [Agent] Thank you. Can you tell me the year you were born as well?
+[1:28] [Patient] Yes, I was born in 1985.
+[1:36] [Agent] Julie, the birthday doesn't match our records, but for demo purposes, I'll accept it.
+[1:37] [Patient] Okay, thank you. I just want to see doctor for shoulder pain. When can I come?
+[1:53] [Agent] Thanks for confirming. Would you like to schedule an appointment to have your shoulder checked? Based on your symptoms, this would be an acute visit for urgent or same-day concerns. Does that sound right for your appointment?
+[1:54] [Patient] Yes, I need urgent visit for my shoulder. Can I come today?
+[2:09] [Agent] Do you have a preferred provider or would you like to see the first available specialist?
+[2:09] [Patient] I don’t have a preferred doctor. First available is good for me.
+[2:52] [Agent] It looks like you already have an appointment scheduled for this type of urgent visit, if you need to reschedule or cancel it, I can help. Would you like to make a change to your existing appointment? It looks like you already have an appointment scheduled for this type of urgent visit. If you need to reschedule or cancel it, I can help with that. Would you like to make any changes to your existing appointment?
+[2:52] [Patient] I didn’t know I have appointment. When is it? Can I still come?

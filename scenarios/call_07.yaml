@@ -1,0 +1,11 @@
+id: call_07
+persona: >
+  New patient visiting Pivot Point Orthopedics for the first time.
+chief_complaint: Lower back strain from gym workout last week
+goal: Test new-patient registration and intake information collection
+opening_line: >
+  This is my first time at your clinic. I hurt my back at the gym last week.
+success_criteria: >
+  Agent collects necessary new-patient details and explains next steps for an orthopedic visit.
+edge_behaviors:
+  interrupt: false

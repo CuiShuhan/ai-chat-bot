@@ -1,0 +1,26 @@
+# Transcript: call_01
+
+[0:13] [Patient] Hi, I'm new here. I hurt my ankle playing basketball and I don't know how to see a doctor.
+
+[0:16] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:17] [Patient] Hi, my name is Yiming Wang. I have an ankle sprain and I would like to make an appointment to see a doctor.
+[0:34] [Agent] Are you looking to schedule an appointment with a doctor, or do you have a question about one of our providers? I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:35] [Patient] No, I'm Yiming Wang. I need to schedule an appointment for my ankle. Can you help me with that?
+[0:50] [Agent] Could you please provide your date of birth?
+[0:51] [Patient] Sure, my date of birth is March 15, 2001.
+[1:02] [Agent] I need your full name and date of birth to help with scheduling. Could you...
+[1:03] [Patient] Of course! My full name is Yiming Wang and my date of birth is March 15, 2001.
+[1:20] [Agent] Just to confirm, I have your name as Yun-Ning Kwan in your date of birth. Could you please provide your last name as well as your date of birth? I want to make sure I have your full name for the appointment.
+[1:21] [Patient] My name is Yiming Wang, and my date of birth is March 15, 2001.
+[1:40] [Agent] Thank you. Could you please spell out your full name for me, just to make sure I have it correct?
+[1:41] [Patient] Sure! It’s Y-I-M-I-N-G W-A-N-G.
+[1:56] [Agent] I want to make sure I have your name right. Could you please spell out your first and last name letter by letter?
+[1:57] [Patient] Of course! My first name is Y-I-M-I-N-G, and my last name is W-A-N-G.
+[2:11] [Agent] Please go ahead and spell out your first and last name, letter by letter.
+[2:12] [Patient] Sure! My first name is Y-I-M-I-N-G, and my last name is W-A-N-G.
+[2:24] [Agent] Could you please spell out your full name, including your last name, letter by letter? Please spell out your first and last name, one letter at a time.
+[2:25] [Patient] Okay! My first name is Y-I-M-I-N-G, and my last name is W-A-N-G.
+[2:37] [Agent] I need your full name spelled out letter by letter to find your record. Please spell your first and last name for me.
+[2:39] [Patient] Sure! My first name is Y-I-M-I-N-G, and my last name is W-A-N-G.
+[2:51] [Agent] And I have your date of birth as March 15th, 2000.
+[2:52] [Patient] Actually, my date of birth is March 15, 2001.

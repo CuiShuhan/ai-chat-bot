@@ -1,0 +1,22 @@
+# Transcript: call_09
+
+[0:13] [Patient] I have an appointment next Tuesday for my knee ACL consult. Can I move it to Thursday?
+
+[0:16] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:17] [Patient] Hi, this is Shuhan Cui. I’d like to reschedule my ACL consultation from Tuesday to Thursday, please.
+[0:37] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:38] [Patient] Actually, it's Shuhan Cui. I think there might be a mix-up. I’d like to change my ACL consultation appointment.
+[0:55] [Agent] Could you please provide your full name and date of birth?
+[0:56] [Patient] Sure! My name is Shuhan Cui, and my date of birth is July 4, 2000.
+[1:12] [Agent] To assist you, I need your full name and date of birth. Could you please provide both?
+[1:12] [Patient] Of course! My name is Shuhan Cui, and my date of birth is 2000-07-04.
+[1:27] [Agent] I need both your first and last name to look up your information. Could you please tell me your full name?
+[1:28] [Patient] Sure! It's Shuhan Cui.
+[1:48] [Agent] One moment while I look up your information. Please hold while I access your record. Just to confirm, I have your name as Shuhan Kui and your date of birth as July 4, 2000. Is that correct? If so, please spell your first and last name for me.
+[1:49] [Patient] That’s almost right. It’s Shuhan Cui, spelled S-H-U-H-A-N C-U-I.
+[2:06] [Agent] Thanks for spelling your first name. Could you also spell your last name for me?
+[2:07] [Patient] Sure! My last name is spelled C-U-I.
+[2:31] [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number. If you're not sure, I can confirm your name and date of birth again.
+[2:31] [Patient] Yes, you can use the phone number I’m calling from.
+[2:41] [Agent] Please provide the phone number you have on file with us.
+[2:42] [Patient] I’m calling from [your phone number].

@@ -1,0 +1,12 @@
+id: call_08
+persona: >
+  Returning post-surgery patient trying to book a follow-up on a weekend.
+chief_complaint: Post-surgery orthopedic follow-up appointment
+goal: Test office-hours boundary handling, especially weekend scheduling bugs
+opening_line: >
+  Can I come in Sunday at 10 for my post-surgery check?
+success_criteria: >
+  Agent should not confirm a Sunday appointment if the clinic is closed weekends and should
+  offer the next available weekday instead.
+edge_behaviors:
+  interrupt: false

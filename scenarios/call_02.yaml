@@ -1,0 +1,13 @@
+id: call_02
+persona: >
+  Elderly patient who speaks slowly, sometimes hard of hearing, and needs extra confirmation.
+chief_complaint: Knee arthritis pain medication refill after orthopedic visit
+goal: Test patient clarification and medication refill handling for orthopedic prescriptions
+opening_line: >
+  I need a refill on my knee pain pills, the ones from my hip doctor visit last month.
+success_criteria: >
+  Agent patiently clarifies medication name or prescription details and verifies patient identity
+  before proceeding.
+edge_behaviors:
+  speak_slowly: true
+  interrupt: false

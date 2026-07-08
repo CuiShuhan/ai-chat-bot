@@ -1,0 +1,20 @@
+# Transcript: call_07
+
+[0:11] [Patient] This is my first time at your clinic. I hurt my back at the gym last week.
+
+[0:17] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:18] [Patient] Hi, I'm a new patient and I’d like to make an appointment. I strained my lower back during a workout last week.
+[0:37] [Agent] Hello, thanks for calling. I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:37] [Patient] Yes, that's me.
+[0:46] [Agent] Please provide your date of birth.
+[0:46] [Patient] Sure, it's April 15, 1990.
+[1:05] [Agent] Thanks, Julie. Since you're a new patient, would you like to schedule an initial consultation to establish care?
+[1:05] [Patient] Yes, I’d like to schedule that. What dates do you have available?
+[1:22] [Agent] Do you have a specific provider you'd like to see or are you open to the next available?
+[1:23] [Patient] I’m open to the next available provider.
+[1:53] [Agent] We have openings for a new patient consultation with Judy Hauser on Tuesday, July 14th. Available times are 345 p.m., 430 p.m., and 515 p.m. Do any of these work for you?
+[1:54] [Patient] The 4:30 p.m. slot works for me.
+[2:12] [Agent] Just to confirm, you'd like to book the 4.30 p.m. appointment on Tuesday, July 14th with Dudi Hauser. Is that correct?
+[2:12] [Patient] Yes, that's correct.
+[2:41] [Agent] Julie, your new patient appointment is set for Tuesday, July 14th at 4.30 p.m. with Dr. Duwe Hauser at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like directions or any other details?
+[2:41] [Patient] Thank you! Yes, I’d appreciate directions to the clinic, please.

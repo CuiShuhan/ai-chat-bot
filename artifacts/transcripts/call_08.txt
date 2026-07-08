@@ -1,0 +1,24 @@
+# Transcript: call_08
+
+[0:09] [Patient] Can I come in Sunday at 10 for my post-surgery check?
+
+[0:14] [Agent] This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] [Patient] Hi, I’m a post-surgery patient and I’d like to schedule a follow-up appointment. Do you have any openings this weekend?
+[0:37] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:38] [Patient] Yes, that's me. I just need to get in for a follow-up after my surgery.
+[0:51] [Agent] please provide your date of birth.
+[0:52] [Patient] Sure, it’s June 15, 1985.
+[1:01] [Agent] I need your date of birth to continue. Could you please tell me your date of birth?
+[1:02] [Patient] Of course! It’s June 15, 1985.
+[1:11] [Agent] Thank you. Just to confirm, you'd like to schedule a follow-up appointment after your surgery. Is that correct?
+[1:12] [Patient] Yes, that’s right! I’m looking to schedule it for this weekend if possible.
+[1:26] [Agent] Just to confirm, you want to book a follow-up consultation after your surgery? Is that right? Do you have a specific provider you'd like to see? Or are you open to any available provider?
+[1:27] [Patient] Yes, I’d like to book a follow-up. I’m open to any available provider. Just need to make sure I get checked out soon.
+[1:47] [Agent] Which provider would you like to see for your follow-up appointment? Let me check for the next available follow-up appointment with any provider. One moment.
+[1:48] [Patient] I’m okay with any provider. Thank you for checking!
+[2:09] [Agent] It looks like you already have a follow-up appointment booked. If you need to reschedule or cancel it, I can help with that. Would you like to reschedule or cancel your current appointment? You already have a follow-up appointment scheduled. If you want to change or cancel it, I can help. Would you like to reschedule or cancel your current appointment?
+[2:10] [Patient] Oh, I didn’t realize I already had one. When is it scheduled for?
+[2:26] [Agent] No problem. If you need to check the details, reschedule, or cancel your appointment, just let me know.
+[2:28] [Patient] Could you please tell me when my current appointment is scheduled? I’d like to know if I can still make it.
+[2:51] [Agent] No worries. I don't have access to your current appointment details. I recommend calling a clinic directly and they can provide the exact date and time for your follow-up. Is there anything else I can help you with?
+[2:51] [Patient] Got it, thanks for the info. I’ll try calling the clinic directly to find out. I appreciate your help!

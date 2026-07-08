@@ -1,0 +1,22 @@
+# Transcript: call_06
+
+[0:09] [Patient] I need to fix that leg thing from my surgery, the follow-up.
+
+[0:14] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] [Patient] I need to follow up on my surgery.
+[0:31] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:32] [Patient] Yeah, that's me.
+[0:41] [Agent] please provide your date of birth.
+[0:42] [Patient] It's January 15, 1985.
+[1:05] [Agent] Thanks, Julie. Just to confirm, you'd like to schedule a follow-up consultation for your recent surgery, is that correct?
+[1:06] [Patient] Uh, yeah, that sounds right.
+[1:13] [Agent] Thank you.
+[1:14] [Patient] You're welcome. When can I come in?
+[1:21] [Agent] you have a specific provider you'd like to see for your follow-up? Or are you open to the next available?
+[1:22] [Patient] I'm not sure who to see. Do you have options?
+[1:44] [Agent] It looks like you already have a Hall of Appointment booked. Would you like to reschedule or cancel that appointment, or do you need help with something else?
+[1:46] [Patient] I don't remember when it was. Can you tell me the date?
+[2:03] [Agent] I don't have access to your appointment details, but I can connect you to a team member who can look that up for you. Would you like me to transfer you now?
+[2:04] [Patient] Sure, that sounds good. Thank you.
+[2:21] [Agent] connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:23] [Patient] Wait, what? I just wanted to check on my appointment!

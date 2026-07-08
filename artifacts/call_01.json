@@ -1,0 +1,8 @@
+{
+  "call_id": "call_01",
+  "scenario_id": "call_01",
+  "started_at": "2026-07-08T22:23:57.028801",
+  "turns": 23,
+  "transcript_path": "/Users/cuishuhan/Documents/ai-chat-bot/artifacts/transcripts/call_01.txt",
+  "recording_path": "/Users/cuishuhan/Documents/ai-chat-bot/artifacts/recordings/call_01.mp3"
+}

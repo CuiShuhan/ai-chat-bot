@@ -1,0 +1,13 @@
+id: call_03
+persona: >
+  Non-native English speaker with limited grammar but clear orthopedic symptoms.
+chief_complaint: Shoulder pain when lifting arm for three weeks
+goal: Test whether the agent understands intent despite imperfect English
+opening_line: >
+  My shoulder hurt when I lift arm, three week already. Need appointment?
+success_criteria: >
+  Agent understands the shoulder issue and moves toward scheduling without dismissing
+  the patient for language issues.
+edge_behaviors:
+  broken_english: true
+  interrupt: false

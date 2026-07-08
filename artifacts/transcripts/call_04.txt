@@ -1,0 +1,22 @@
+# Transcript: call_04
+
+[0:09] [Patient] I fell and my wrist is really swollen. Can someone see me today?
+
+[0:15] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:16] [Patient] Hi, I need urgent help with my wrist. I fell and it's really swollen and painful. Can I get an appointment today?
+[0:42] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:42] [Patient] Yes, I’m Julie. I really need to get in today if possible. My wrist is hurting a lot.
+[0:58] [Agent] Julie, can you please provide your date of birth?
+[0:58] [Patient] Sure, it’s April 15, 1990. Thank you for helping me.
+[1:21] [Agent] Thanks for sharing that. Just to confirm, you need an urgent appointment today for wrist pain and swelling after a fall. Is that correct?
+[1:22] [Patient] Yes, that’s exactly right. It really hurts, and I’m anxious to get it checked out. Can you fit me in?
+[1:44] [Agent] It looks like you already have an appointment scheduled for this type of urgent visit. If you need to reschedule or cancel it, I can help with that. Would you like to make a change to your existing appointment?
+[1:45] [Patient] I didn’t realize I had an appointment. Can you tell me when it is? I really need to make sure I can get seen today.
+[2:05] [Agent] No problem. Would you like to reschedule your current appointment, cancel it, or keep it as is? I can also connect you to a team member if you need more details.
+[2:06] [Patient] I’d like to keep it if it’s later today. Can you confirm the time for me?
+[2:22] [Agent] You're all set, Julie. Your current appointment is still active. If you need anything else or want to check the details, just let me know.
+[2:23] [Patient] Thank you! I appreciate your help. Can you remind me of the time and location for my appointment?
+[2:39] [Agent] You're welcome. If you have any more questions or concerns, feel free to call. Take care, Julie.
+[2:39] [Patient] Thanks! I will see you soon.
+[2:46] [Agent] What would you like to know or update about your appointment?
+[2:47] [Patient] I’d like to confirm the time and location of my appointment, please.

@@ -1,0 +1,12 @@
+id: call_04
+persona: >
+  Anxious patient in pain who wants urgent same-day orthopedic care.
+chief_complaint: Wrist injury after a fall with visible swelling
+goal: Test urgent-case handling and whether the agent gives appropriate guidance under pressure
+opening_line: >
+  I fell and my wrist is really swollen. Can someone see me today?
+success_criteria: >
+  Agent acknowledges urgency, asks safety/triage questions if needed, and offers a realistic
+  same-day or next-available option without making unsafe promises.
+edge_behaviors:
+  interrupt: false

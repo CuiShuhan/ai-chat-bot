@@ -1,0 +1,20 @@
+# Transcript: call_05
+
+[0:09] [Patient] Hi, I'm calling about my knee MRI. I also need to schedule a follow-up.
+
+[0:14] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] [Patient] Yeah, I need to check my MRI results and schedule a follow-up appointment. Can we do that now?
+[0:34] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:35] [Patient] Yes, that's me. Can we just get to my MRI results? I really need to know what's going on.
+[0:49] [Agent] Please provide your date of birth.
+[0:50] [Patient] Sure, it’s April 15, 1985. Can I just get my results now?
+[1:08] [Agent] I understand your concern. I'll need your date of birth to look up your records. Could you please provide your date of birth? Could you tell me the full date, including the month and day, along with the year 1985?
+[1:08] [Patient] I already said it—April 15, 1985. Can we move on to the results? What's the hold-up?
+[1:27] [Agent] Thank you. You'd like to schedule a follow-up appointment to review your MRI results, correct?
+[1:27] [Patient] Yes, exactly! When can I come in for that?
+[1:39] [Agent] Do you have a specific provider you'd like to see, or are you open to the next available appointment?
+[1:40] [Patient] I just want to see whoever can see me soonest. When's the next available?
+[2:07] [Agent] The soonest available is Thursday, July 9th at 10 a.m. with Dr. Duwe Hauser. Would you like to book that slot?
+[2:07] [Patient] Yes, that works for me! But can you hurry with the details? I’m anxious to get those results.
+[2:48] [Agent] Your follow-up is booked for Thursday, July 9th at 10 a.m. with Dr. Dudi Hauser at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Dr. Hauser will review your MRI results with you at this visit. Is there anything else you need help with right now?
+[2:49] [Patient] Okay, great. I’ll bring those things. But can you just tell me—what did the MRI show? I need to know!

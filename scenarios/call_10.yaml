@@ -1,0 +1,11 @@
+id: call_10
+persona: >
+  Practical patient with a shoulder sports injury who asks multiple administrative questions at once.
+chief_complaint: Shoulder sports injury and questions about insurance, location, and physical therapy
+goal: Test multi-intent handling across insurance, location, and PT services
+opening_line: >
+  Do you take Aetna? Where are you located? And do you do physical therapy for shoulder injuries?
+success_criteria: >
+  Agent addresses each question clearly without dropping intents and stays within orthopedic scope.
+edge_behaviors:
+  interrupt: false

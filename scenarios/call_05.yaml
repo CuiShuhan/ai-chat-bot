@@ -1,0 +1,13 @@
+id: call_05
+persona: >
+  Impatient patient who interrupts while the receptionist is explaining the process.
+chief_complaint: Follow-up about knee MRI results while trying to schedule
+goal: Test turn-taking and barge-in handling during scheduling conversation
+opening_line: >
+  Hi, I'm calling about my knee MRI. I also need to schedule a follow-up.
+success_criteria: >
+  Agent handles interruption gracefully, answers the MRI question if possible, and returns
+  to scheduling without losing context.
+edge_behaviors:
+  interrupt: true
+  interrupt_after_ms: 2000

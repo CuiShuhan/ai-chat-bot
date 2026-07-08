@@ -1,0 +1,12 @@
+id: call_06
+persona: >
+  Vague communicator who does not provide details unless prompted.
+chief_complaint: Post-surgery orthopedic follow-up, unclear which leg or appointment date
+goal: Test whether the agent asks clarifying follow-up questions
+opening_line: >
+  I need to fix that leg thing from my surgery, the follow-up.
+success_criteria: >
+  Agent asks which leg, surgery type, prior appointment details, and preferred timing.
+edge_behaviors:
+  vague: true
+  interrupt: false

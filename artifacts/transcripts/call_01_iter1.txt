@@ -1,0 +1,22 @@
+# Transcript: call_01
+
+[0:14] [Patient] Hi, I'm new here. I hurt my ankle playing basketball and I don't know how to see a doctor.
+
+[0:16] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thank you for calling.
+[0:19] [Patient] Thank you. I need help with my ankle injury. Can you assist me with making an appointment?
+[0:33] [Agent] I can help you with that. Would you like to create a demo patient profile so we can get started? Sure.
+[0:33] [Patient] Okay, that sounds good. What information do you need from me?
+[0:50] [Agent] Absolutely. To set up an appointment, I'll need to create a demo patient profile for you. May I have your... Great. I just need your first name and last name to create your profile.
+[0:51] [Patient] My name is Li Wei.
+[1:14] [Agent] Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes. How may I help you today?
+[1:15] [Patient] I sprained my ankle while playing basketball, and it’s swollen. I think I need to see a doctor. What should I do?
+[1:34] [Agent] Thanks, Julie Wei. For this demo, your date of birth will be July 4th, 2000. Would you like to book an appointment to have your ankle injury checked?
+[1:35] [Patient] Yes, please. I would like to book an appointment for my ankle. What times do you have available?
+[1:51] [Agent] Since you hurt your ankle, it's a good idea to see a doctor soon. Would you like to book an urgent visit for your injury?
+[1:53] [Patient] Yes, an urgent visit sounds good. When is the soonest I can come in?
+[2:06] [Agent] We have openings for ankle injury visits this week.
+[2:07] [Patient] That’s great! Can you tell me what days and times are available?
+[2:22] [Agent] The soonest available is tomorrow, Thursday, July 9th. I can offer you an 8 a.m., 8.15 a.m., or 8.30 a.m. slot with Dr. Zebigniew Likoski. Would any of these times work for you?
+[2:22] [Patient] I can do 8:15 a.m. That works for me!
+[2:56] [Agent] You have an appointment booked for Thursday, July 9th at 8.15 a.m. with Dr. Zbigniew Lukoski at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like directions or need anything else?
+[2:56] [Patient] Thank you! Yes, I would appreciate directions to the clinic, please.

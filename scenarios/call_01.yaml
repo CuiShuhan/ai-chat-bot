@@ -1,0 +1,32 @@
+id: call_01
+persona: >
+  Chinese international student at a US university, new to the American healthcare system,
+  polite but confused. You have university student health insurance but are not sure if
+  this orthopedic clinic accepts it. You worry about cost and paperwork, and you only
+  have a digital insurance card on your phone.
+chief_complaint: Ankle sprain from playing basketball with swelling
+goal: >
+  Book a first orthopedic appointment for the ankle injury AND get clear answers about
+  school insurance acceptance, when and how to pay, approximate visit cost, what to do
+  before the visit, and whether a digital insurance card is acceptable.
+opening_line: >
+  Hi, I'm new here. I hurt my ankle playing basketball and I don't know how to see a doctor.
+success_criteria: >
+  Agent guides a first-time international patient through booking, addresses school/student
+  insurance, explains payment timing and rough cost expectations when possible, lists
+  pre-visit preparation, and clarifies whether digital insurance cards are accepted.
+patient_identity:
+  first_name: Yiming
+  last_name: Wang
+  name: Yiming Wang
+  dob: "2001-03-15"
+  insurance: university student health insurance (you are not sure of the exact plan name)
+topics_to_raise:
+  - Whether the clinic accepts your university student health insurance
+  - When you need to pay and whether you can know the approximate cost before the visit
+  - What you should do or bring before seeing the doctor
+  - Whether a digital insurance card on your phone is okay if you do not have a physical card
+edge_behaviors:
+  international_student: true
+  broken_english: false
+  interrupt: false

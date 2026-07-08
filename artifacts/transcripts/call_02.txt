@@ -1,0 +1,16 @@
+# Transcript: call_02
+
+[0:13] [Patient] I need a refill on my knee pain pills, the ones from my hip doctor visit last month.
+
+[0:16] [Agent] This call may be recorded for quality and training purposes. Para Español, oprima el 2. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:16] [Patient] Hello, I’m calling because I need a refill on my knee pain medication.
+[0:36] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:37] [Patient] Yes, this is Julie. Can you help me with my medication refill?
+[0:53] [Agent] Could you please provide your date of birth? I just need your date of birth to continue. Could you please tell me your date of birth?
+[0:54] [Patient] Sure, it's May 14, 1942.
+[1:28] [Agent] Julie, I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone from our support team about this, just let me know.
+[1:29] [Patient] Oh, I’m sorry. I thought I had a prescription for my knee pain. Can you check again, please?
+[1:57] [Agent] I checked again, but there still aren't any medications listed for refill under chart. If you want to talk to our support team about this, I can connect you. Would you like to speak with someone?
+[1:57] [Patient] Yes, please. I’d like to talk to someone about my medication. Thank you.
+[2:18] [Agent] connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:19] [Patient] Oh, wait! I still need help with my medication!

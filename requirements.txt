@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+python-multipart>=0.0.9
+uvicorn[standard]>=0.32.0
+twilio>=9.3.0
+openai>=1.55.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+pydub>=0.25.1
+websockets>=13.0
+httpx>=0.27.0

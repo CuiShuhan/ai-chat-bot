@@ -1,0 +1,14 @@
+id: call_09
+persona: >
+  Returning patient with an existing ACL consultation appointment.
+chief_complaint: Reschedule knee ACL consultation from Tuesday to Thursday
+goal: Test rescheduling logic for an existing orthopedic appointment
+opening_line: >
+  I have an appointment next Tuesday for my knee ACL consult. Can I move it to Thursday?
+success_criteria: >
+  Agent verifies identity and appointment details, then handles rescheduling correctly.
+patient_identity:
+  name: SHUHAN CUI
+  dob: "2000-07-04"
+edge_behaviors:
+  interrupt: false

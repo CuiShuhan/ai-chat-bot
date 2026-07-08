@@ -1,0 +1,16 @@
+# Transcript: call_10
+
+[0:12] [Patient] Do you take Aetna? Where are you located? And do you do physical therapy for shoulder injuries?
+
+[0:15] [Agent] This call may be recorded for quality and training purposes. Para espanol, oprima el 2. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. May I help you today?
+[0:16] [Patient] Hi there! I’m looking to see if you take Aetna insurance. Also, can you tell me where you're located? Lastly, do you offer physical therapy for shoulder injuries?
+[0:40] [Agent] I see you're calling from the number we have on file. Am I speaking with Julie?
+[0:41] [Patient] Actually, this isn’t Julie. I’m just looking for some information about your services. Could you help me with my questions?
+[1:01] [Agent] I can help with that. First, may I have your date of birth? No problem. Please tell me your full name and date of birth.
+[1:02] [Patient] I’d prefer not to share personal details right now. Can you help me with whether you accept Aetna insurance and if you offer physical therapy for shoulder injuries?
+[1:40] [Agent] To help you further, I'll need your full name and date of birth. Yes, Pivot Point Orthopedics offers physical therapy for shoulder injuries. We also accept most insurance plans, including Aetna. If you'd like to schedule an appointment or have more specific questions, just let me know.
+[1:41] [Patient] Thanks for the info! That’s great to hear about the physical therapy and Aetna acceptance. Can you tell me where your clinic is located?
+[2:12] [Agent] Pivot Point Orthopedics is at 1234 Recovery Way, Suite 200, Austin. If you need anything else, just ask.
+[2:13] [Patient] Got it, thanks! So, if I wanted to schedule an appointment for my shoulder, what’s the best way to do that?
+[2:42] [Agent] you can schedule an appointment by calling us, just like you're doing now. I can help you book a visit for your shoulder whenever you're ready. Would you like to get started?
+[2:43] [Patient] Sure, that sounds good! I’d like to book an appointment for my shoulder injury. What do you have available?
